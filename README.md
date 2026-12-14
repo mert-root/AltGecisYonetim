@@ -5,7 +5,6 @@
   <img src="https://img.shields.io/badge/.NET-11.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 11" />
   <img src="https://img.shields.io/badge/Windows%20Forms-WinForms-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Forms" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Ders-G%C3%B6rsel%20Programlama-14B8A6?style=for-the-badge" alt="Görsel Programlama" />
 </p>
 
 **Alt Geçit Yönetim & İzleme Paneli**, İstanbul’daki beş alt geçitte ani yağışlar sırasında oluşabilecek su baskını riskini izlemek ve operatör müdahalesini hızlandırmak için **C# Windows Forms** ile geliştirilmiş bir masaüstü takip ve karar destek uygulamasıdır.
