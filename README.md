@@ -49,14 +49,6 @@ Uygulama gerçek bir fiziksel sensör yerine **akıllı şehir simülasyonu** ma
 
 ---
 
-## 🖼️ Ekran Görüntüsü
-
-<!-- Ekran görüntüsünü ekranlar/ana-ekran.png olarak ekledikten sonra aşağıdaki yorum işaretini kaldırabilirsiniz: -->
-<!-- ![Alt Geçit Yönetim Ana Ekran](ekranlar/ana-ekran.png) -->
-> *Ekran görüntüsü eklenecek (`ekranlar/ana-ekran.png`).*
-
----
-
 ## 📂 Proje Yapısı
 
 ```text
